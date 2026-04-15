@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f5fbfd;
+  --foreground: #11384a;
+  --surface: #ffffff;
+  --primary: #0f7ea1;
+  --primary-strong: #0a607b;
+  --danger: #d42929;
+  --muted: #5b7280;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-primary: var(--primary);
+  --color-primary-strong: var(--primary-strong);
+  --color-danger: var(--danger);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  outline-color: var(--primary);
+}
+
+*:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--primary) 60%, white);
+  outline-offset: 2px;
+}
